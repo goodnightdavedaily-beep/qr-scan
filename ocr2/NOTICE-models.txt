@@ -1,0 +1,2 @@
+PP-OCRv6 models (det.ort, rec.ort, dict.txt): PaddleOCR, Apache License 2.0, https://github.com/PaddlePaddle/PaddleOCR
+Converted/distributed by ppu-paddle-ocr (MIT).
